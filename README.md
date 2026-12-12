@@ -1,9 +1,9 @@
 keepalived
 =========
 
-Keepalivd is a tool to manage a VIP in a private datacenter setup.
-This role installs and configured keepalived so that a VIP is allways available on one of the PgVillage machines.
-This role is part of PgVillage, which is an opinated PostgreSQL deployment for Virtual Machines.
+Keepalived is a tool to manage a VIP in a private datacenter setup.
+This role installs and configures keepalived so that a VIP is always available on one of the PgVillage machines.
+This role is part of PgVillage, which is an opinionated PostgreSQL deployment for Virtual Machines.
 
 Requirements
 ------------
